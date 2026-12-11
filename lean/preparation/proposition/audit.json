@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The critical value occurs at zero mass, and both positive and negative mass values are allowed in the later interval.",
+      "clause": "critical-mass",
+      "conclusion": "The Lean constants use precisely those real powers. The matrix construction uses the critical potential plus the mass, preserving the original displacement.",
+      "definitions": "Footnote three on page sixteen supplies the radical, the coefficients and both cube roots. Page sixteen defines mass as potential minus the critical potential.",
+      "dependencies": "Only elementary real arithmetic and real powers enter the definition. No spectral claim is assumed in the critical parameter.",
+      "hypotheses": "The listed roots are real. The radical is positive since three times the square root of thirty-three exceeds thirteen, so the real-power denominator is positive.",
+      "nonvacuity": "The radical is strictly positive. The potential is a well-defined finite real number, so the definition has no undefined denominator.",
+      "quantifiers": "The critical potential is fixed exactly, and the displacement mass is a real variable.",
+      "scope_and_credit": "The exact expression is credited to footnote three of Fabbri, Marcelli and Giuliani, and the proof target treats it as a specified model parameter.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both corner entries are included with conjugate signs, and the mass-zero matrix is obtained by using the critical potential. All real momenta are defined.",
+      "clause": "bloch-hamiltonian",
+      "conclusion": "Adding the upper triangular matrix and its conjugate transpose doubles its real half-diagonal entries and restores all conjugate off-diagonal pairs, giving exactly the displayed six-by-six Hermitian matrix.",
+      "definitions": "The positive Fourier sign of Equation Two dot Six yields the cosine with phase subtracted and the positive corner exponential. The on-site coefficients come from Equation Three dot Eight.",
+      "dependencies": "Hermiticity follows from conjugate transpose distributing over addition and being an involution. The explicit finite Fourier expression is analytic in the mass.",
+      "hypotheses": "The gauge and six-site unit cell are fixed by page fifteen. The Hamiltonian is the Bloch matrix before chemical potential subtraction, and mass enters affinely.",
+      "nonvacuity": "The six-dimensional Hermitian matrix exists for every real parameter choice. Its entries are explicitly specified and require no choice of eigenvectors.",
+      "quantifiers": "The matrix is defined for every pair of real momentum coordinates and every real mass, with six ordered internal sites.",
+      "scope_and_credit": "Equations Three dot Seven and Three dot Eight on page fifteen and the Fourier convention on page six determine this matrix, whose explicit expansion is part of the formalization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The upper endpoints pi and pi over six are included and the opposite lower endpoints are excluded, so torus-boundary points are represented once.",
+      "clause": "zone-and-periods",
+      "conclusion": "The four inequalities in the Lean zone predicate are exactly the half-open rectangle obtained by multiplying each reciprocal basis vector by its original coefficient interval.",
+      "definitions": "The real-space basis on page fifteen and reciprocal pairing on page six give periods two pi and pi over three. Equation Two dot Five uses left-open right-closed basis coefficients.",
+      "dependencies": "The zone follows directly from the reciprocal relation and the fixed cell. Periodicity follows from the cosine and exponential entries.",
+      "hypotheses": "The matrix is periodic in the two reciprocal periods and its ordered eigenvalues are continuous in momentum, as described on page six.",
+      "nonvacuity": "The origin and the specified Fermi point both satisfy the zone predicate, and the fundamental rectangle represents the complete compact reciprocal torus.",
+      "quantifiers": "The original universal momentum statements range over the infinite-volume fundamental zone, represented by two real coordinates.",
+      "scope_and_credit": "This is the infinite-volume zone in Equation Two dot Five applied to the authors’ six-site model, rather than the finite-volume discretization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equality of the selected two eigenvalues at zero mass is an obligation in the later conjunction. Repeated eigenvalues remain part of the ordered list.",
+      "clause": "ordered-bands-and-energy",
+      "conclusion": "The Lean definition uses reversed index one for the second band to define the constant energy. Reversed index two is used for the third band in the following obligations.",
+      "definitions": "The increasing ordering in the paper is implemented by reversing the zero-based descending eigenvalue index. The Fermi energy is the second band at the specified Fermi point with zero mass.",
+      "dependencies": "The spectral ordering is supplied by the Hermitian eigenvalue definition in Mathlib. No unproved ordering or equality at the Fermi point is taken as an extra hypothesis.",
+      "hypotheses": "The explicit matrix is Hermitian, so its ordered real eigenvalues are defined. The Fermi point lies inside the stated fundamental zone.",
+      "nonvacuity": "The matrix has six eigenvalues with multiplicity and the indices one and two are valid members of the six-element index type.",
+      "quantifiers": "Six real eigenvalues are counted at every parameter value. The chosen band index is fixed to the second band by the example on page sixteen.",
+      "scope_and_credit": "Page six defines ordered bands, and the text on page sixteen fixes the second and third bands, the Fermi point and the common critical energy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The actual Fermi point belongs to the zone and both equalities hold there. The inclusive upper and exclusive lower boundaries of the zone are covered, without redundant periodic representatives.",
+      "clause": "critical-contact-and-uniqueness",
+      "conclusion": "Lean requires the third band at the Fermi point to equal the energy, global upper and lower bounds for the second and third bands respectively, and a separate equality biconditional for each band. These give both extrema and their unique common location.",
+      "definitions": "The energy is the second band at zero mass and at the specified Fermi point. The bands are the ordered second and third eigenvalues.",
+      "dependencies": "All spectral conclusions are obligations derived from the fixed matrix, not premises. The local conical bounds from the third item of the assumption are not required by the target.",
+      "hypotheses": "The mass is exactly zero for every critical assertion, the model parameters are fixed, and the momentum is in the original fundamental domain.",
+      "nonvacuity": "The explicit equality and the Fermi point inside the zone prevent an empty-extremum interpretation. Both critical extrema are attained at that point if the target holds.",
+      "quantifiers": "There is an explicit equality at the fixed Fermi point, followed by universal quantification over all real momentum pairs satisfying the zone predicate.",
+      "scope_and_credit": "This is Assumption Two item one at zero mass, including the equality characterization after Equation Two dot Seven, specialized to the single Fermi point stated on page sixteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The closed interval includes both endpoints. Zero mass is handled by the earlier conjunction, and the gap may shrink as mass approaches zero. No mass-independent positive gap is demanded.",
+      "clause": "nonzero-mass-uniform-gap",
+      "conclusion": "The two inequalities in Lean put the entire second band below the fixed energy by the positive gap and the entire third band above it by that gap. By continuity on the compact reciprocal torus, strict inequalities of the extrema in Equation Two dot Seven are equivalent to this formulation with one common positive gap for each fixed mass.",
+      "definitions": "The lower band is the second band and the upper band is the third band. The energy is the same constant from the critical mass for both inequalities throughout the interval.",
+      "dependencies": "The ordered spectra are continuous and periodic by the explicit finite Hermitian matrix and the reciprocal periods, so extrema over the fundamental domain are attained even though its Euclidean representative is half-open.",
+      "hypotheses": "The original interval has a positive but unspecified radius. Mass is real, zero is excluded, and momenta belong to the infinite-volume Brillouin zone.",
+      "nonvacuity": "A positive radius includes nonzero masses of both signs, and the zone is nonempty. The strictly positive gap excludes equality with the Fermi energy at every permitted nonzero mass.",
+      "quantifiers": "A positive real radius is chosen first. Every real mass in its closed interval other than zero must then admit a positive real gap before universal quantification over momentum.",
+      "scope_and_credit": "Page six introduces the symmetric interval and page seven gives Equation Two dot Seven. Page seventeen explicitly leaves analytical verification of items one and two open. The later asymmetric single-band isolation intervals concern a separate calculation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "467601b0c3d29aef5916a5ba0fff036932507f629a9ac14ad0222685cd1ddc1b",
+  "repository": "lean4human/L4H-20261211-134228-2C40-SixBandHofstadterFermiGapAndUniqueFermiPoint",
+  "reviewer_operation": "site-review-G3jGtitNmCd47nTx-l7gHlHudWRmnpcIfpSlMQUIPTk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The complete first item of Assumption Two on page seven is represented, with the analytic mass-dependent explicit model supplied by Equations Three dot Seven and Three dot Eight, the reciprocal zone and Fourier convention from page six, and the exact critical parameter, band pair and single Fermi point from page sixteen and footnote three. Keeping the shared energy fixed, the critical bounds and equality biconditionals express the two attaining extrema and their unique point. The remaining obligation quantifies a positive mass radius, then every nonzero mass in its closed interval, then a positive gap, then every momentum. Continuity and reciprocal periodicity ensure extrema on the compact torus, making this equivalent to Equation Two dot Seven. The page seventeen paragraph expressly identifies both the first and second items as numerical checks awaiting analytic verification. The second item is a separate original question about other bands. Both localized statements and assumptions carry all six display formulas and fifteen inline formulas in each language, aligned with the same frozen English manuscript and Lean bytes.",
+  "source_digest": "b6446ae09f913d98ac6e765b9ca443712b858964f5669e709f40067b1115d2df",
+  "target_id": "proposition"
+}
