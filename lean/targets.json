@@ -24,6 +24,30 @@
           "value": "解析证明将建立临界能带接触、费米点唯一性以及充分小的固定非零质量下第二、第三带与固定费米能的一致分离，从而为六带模型应用电导定理提供第一项谱假设。"
         }
       },
+      "review": {
+        "boundary_cases": "The representative zone excludes its lower endpoints and includes its upper endpoints. The unique Fermi point is interior. Both endpoints of the chosen mass interval are included, and zero mass is addressed by the independent critical conjunction.",
+        "correspondence": {
+          "conclusion": "The second and third bands attain their shared critical energy only at the specified Fermi point. For every nonzero mass in a sufficiently small symmetric closed interval, both are strictly separated from this same energy uniformly throughout the zone.",
+          "correspondence": "The upper-plus-conjugate-transpose construction gives the exact matrix. Reversing the eigenvalue index gives the increasing order. The zone predicate is the paper’s half-open fundamental rectangle, the zero-mass conjunction states the extrema and equality cases, and the mass-dependent positive gap gives the two strict extrema inequalities on the compact reciprocal torus.",
+          "definitions": "Equations Two dot Five and Two dot Six supply the zone and positive-sign Fourier transform. Equations Three dot Seven and Three dot Eight supply the hopping and site potential, and footnote three gives the critical potential. Page sixteen specifies the band pair and Fermi point.",
+          "hypotheses": "This is the fixed six-band model with flux pi divided by three. Its matrix is Hermitian by construction and affine in real mass. The mass radius is existential and no additional spectral condition is assumed.",
+          "reviewer": "site-review-G3jGtitNmCd47nTx-l7gHlHudWRmnpcIfpSlMQUIPTk",
+          "scope": "The original authors explicitly left analytic verification of Assumption Two items one and two to future effort. This proposition isolates item one and specializes its band and point data exactly as on page sixteen. Item two is the separately registered noncritical band separation question.",
+          "source_statement": "Section Two, Assumption Two item one and Equation Two dot Seven, together with the equality characterization immediately following it, specialized to Section Three subsection Two and the numerical verification paragraph on page seventeen."
+        },
+        "dependencies": "The reciprocal-periodic matrix and continuity of ordered Hermitian spectra give extrema on the compact torus. Hermiticity is established directly from the conjugate transpose. No proof of a conductivity theorem or a gap for the four-band model is used.",
+        "domains": "The momentum coordinates and mass are real, the matrix entries are complex, the six ordered eigenvalues are real and repeated with multiplicity, and the zone has the specified reciprocal periods. The mass interval is symmetric and closed.",
+        "evidence": {
+          "audit_sha256": "a846f454abe3e6bf9206b59e22b1b580f2679b7e0eda6d8dfc519a0ab2e50ae8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "467601b0c3d29aef5916a5ba0fff036932507f629a9ac14ad0222685cd1ddc1b"
+        },
+        "nonvacuity": "The zone contains the Fermi point and the origin, and six bands exist for each Hermitian matrix. The critical equality guarantees attainment of both critical extrema. The positive radius admits real nonzero masses of both signs, and the strictly positive momentum-uniform gap cannot hold vacuously.",
+        "preparer": "site-publication-7c9dd45835e41f509650d20b3bc511e611491e7d",
+        "reviewer": "site-review-G3jGtitNmCd47nTx-l7gHlHudWRmnpcIfpSlMQUIPTk",
+        "source_sha256": "b6446ae09f913d98ac6e765b9ca443712b858964f5669e709f40067b1115d2df",
+        "target_digest": "6782b8f2de16b15d36389f177e12a4765aae54a964fe3b0691a249c269a0e9c1"
+      },
       "source": {
         "authors": [
           "Simone Fabbri",
@@ -36,7 +60,7 @@
         "revision": "7c9dd45835e41f509650d20b3bc511e611491e7d",
         "sha256": "b6446ae09f913d98ac6e765b9ca443712b858964f5669e709f40067b1115d2df"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6782b8f2de16b15d36389f177e12a4765aae54a964fe3b0691a249c269a0e9c1"
     }
   }
