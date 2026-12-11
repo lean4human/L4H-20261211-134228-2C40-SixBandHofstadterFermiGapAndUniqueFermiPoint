@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-134228-2C40-SixBandHofstadterFermiGapAndUniqueFermiPoint",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Consider the Hofstadter model with magnetic flux $\\Phi=\\pi/3$ and the on-site potential of Fabbri, Marcelli and Giuliani. Its mass parameter $m$ is measured from the critical potential\n$$d_{\\mathrm{cr}}=\\frac{2}{3}\\left(4-\\frac{4\\cdot 2^{2/3}}{(-13+3\\sqrt{33})^{1/3}}+\\bigl(2(-13+3\\sqrt{33})\\bigr)^{1/3}\\right),\\qquad d=d_{\\mathrm{cr}}+m.$$\n\nFor real momenta $k=(k_1,k_2)$, set\n$$z=e^{6\\mathrm{i}k_2},\\qquad (s_1,s_2,s_3,s_4,s_5,s_6)=\\left(\\frac12,0,-1,0,\\frac12,0\\right),\\qquad a_j=-2\\cos\\left(k_1-\\frac{(j-1)\\pi}{3}\\right)+ds_j\\quad (1\\le j\\le 6).$$\nThe Bloch Hamiltonian obtained from the hopping Hamiltonian and the on-site potential is\n$$H(k_1,k_2;m)=\\begin{pmatrix}\na_1&-1&0&0&0&-z\\\\\n-1&a_2&-1&0&0&0\\\\\n0&-1&a_3&-1&0&0\\\\\n0&0&-1&a_4&-1&0\\\\\n0&0&0&-1&a_5&-1\\\\\n-\\overline{z}&0&0&0&-1&a_6\n\\end{pmatrix}.$$\nLet $\\lambda_1(k;m)\\le\\cdots\\le\\lambda_6(k;m)$ be the real eigenvalues of this Hermitian matrix, counted with multiplicity. Use the Brillouin zone, Fermi point and Fermi energy\n$$\\mathbb{B}=(-\\pi,\\pi]\\times(-\\pi/6,\\pi/6],\\qquad k_F=(-\\pi/3,0),\\qquad \\mu=\\lambda_2(k_F;0).$$\n\nProve analytically the first item of Assumption Two for this model.\n\n1. At zero mass, prove that for every $k\\in\\mathbb{B}$,\n$$\\lambda_3(k_F;0)=\\mu,\\qquad \\lambda_2(k;0)\\le\\mu\\le\\lambda_3(k;0),\\qquad \\left(\\lambda_2(k;0)=\\mu\\iff k=k_F\\right),\\qquad \\left(\\lambda_3(k;0)=\\mu\\iff k=k_F\\right).$$\nIn particular, the maximum of the second band and the minimum of the third band are both $\\mu$, attained only at $k_F$.\n\n2. Prove that there exists $m_0>0$ such that for every real $m\\in[-m_0,m_0]\\setminus\\{0\\}$ there exists a real $\\delta>0$ with\n$$\\lambda_2(k;m)\\le\\mu-\\delta,\\qquad \\lambda_3(k;m)\\ge\\mu+\\delta\\qquad\\text{for all }k\\in\\mathbb{B}.$$\nThe positive gap may depend on the fixed mass, and is uniform over the entire Brillouin zone.",
+          "title": "Fermi gap and unique Fermi point in the six-band Hofstadter model",
+          "value": "An analytic proof would establish the critical band contact, uniqueness of the Fermi point, and the uniform separation of the second and third bands from the fixed Fermi energy at each sufficiently small nonzero mass, supplying the first spectral hypothesis of the conductivity theorem for this six-band example."
+        },
+        "zh": {
+          "statement": "考虑 Fabbri、Marcelli 和 Giuliani 研究的磁通量为 $\\Phi=\\pi/3$ 且带有格点势的 Hofstadter 模型。质量参数 $m$ 以临界势强度为基点，\n$$d_{\\mathrm{cr}}=\\frac{2}{3}\\left(4-\\frac{4\\cdot 2^{2/3}}{(-13+3\\sqrt{33})^{1/3}}+\\bigl(2(-13+3\\sqrt{33})\\bigr)^{1/3}\\right),\\qquad d=d_{\\mathrm{cr}}+m.$$\n\n对实动量 $k=(k_1,k_2)$，令\n$$z=e^{6\\mathrm{i}k_2},\\qquad (s_1,s_2,s_3,s_4,s_5,s_6)=\\left(\\frac12,0,-1,0,\\frac12,0\\right),\\qquad a_j=-2\\cos\\left(k_1-\\frac{(j-1)\\pi}{3}\\right)+ds_j\\quad (1\\le j\\le 6).$$\n由跃迁哈密顿量和格点势导出的 Bloch 哈密顿量为\n$$H(k_1,k_2;m)=\\begin{pmatrix}\na_1&-1&0&0&0&-z\\\\\n-1&a_2&-1&0&0&0\\\\\n0&-1&a_3&-1&0&0\\\\\n0&0&-1&a_4&-1&0\\\\\n0&0&0&-1&a_5&-1\\\\\n-\\overline{z}&0&0&0&-1&a_6\n\\end{pmatrix}.$$\n记 $\\lambda_1(k;m)\\le\\cdots\\le\\lambda_6(k;m)$ 为该厄米矩阵按递增顺序排列、计入重数的实本征值。取布里渊区、费米点和费米能\n$$\\mathbb{B}=(-\\pi,\\pi]\\times(-\\pi/6,\\pi/6],\\qquad k_F=(-\\pi/3,0),\\qquad \\mu=\\lambda_2(k_F;0).$$\n\n请解析证明该模型满足假设二的第一项。\n\n1. 在零质量时，证明对每个 $k\\in\\mathbb{B}$ 均有\n$$\\lambda_3(k_F;0)=\\mu,\\qquad \\lambda_2(k;0)\\le\\mu\\le\\lambda_3(k;0),\\qquad \\left(\\lambda_2(k;0)=\\mu\\iff k=k_F\\right),\\qquad \\left(\\lambda_3(k;0)=\\mu\\iff k=k_F\\right).$$\n因此第二带的最大值与第三带的最小值均为 $\\mu$，且各自仅在 $k_F$ 处取到。\n\n2. 证明存在 $m_0>0$，使得对每个实数 $m\\in[-m_0,m_0]\\setminus\\{0\\}$，均存在实数 $\\delta>0$ 满足\n$$\\lambda_2(k;m)\\le\\mu-\\delta,\\qquad \\lambda_3(k;m)\\ge\\mu+\\delta\\qquad\\text{for all }k\\in\\mathbb{B}.$$\n正谱隙可以依赖于固定的质量参数，但须在整个布里渊区上一致成立。",
+          "title": "六带 Hofstadter 模型的费米谱隙与唯一费米点",
+          "value": "解析证明将建立临界能带接触、费米点唯一性以及充分小的固定非零质量下第二、第三带与固定费米能的一致分离，从而为六带模型应用电导定理提供第一项谱假设。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Simone Fabbri",
+          "Giovanna Marcelli",
+          "Alessandro Giuliani"
+        ],
+        "locator": "Section Two, pages six and seven, Equations Two dot Five through Two dot Seven and Assumption Two, item one. Section Three, subsection Two, pages fifteen through seventeen, Equations Three dot Seven and Three dot Eight, footnote three, and the numerical-evidence paragraph before Equation Three dot Ten.",
+        "path": "README.md",
+        "prior_credit": "Fabbri, Marcelli and Giuliani formulated the spectral hypothesis and identified the critical parameter and Fermi point of this model. They reported numerical verification and explicitly expected an analytic proof in the paragraph before Equation Three dot Ten. This target isolates the first item of their assumption.",
+        "revision": "7c9dd45835e41f509650d20b3bc511e611491e7d",
+        "sha256": "b6446ae09f913d98ac6e765b9ca443712b858964f5669e709f40067b1115d2df"
+      },
+      "state": "preparing",
+      "target_digest": "6782b8f2de16b15d36389f177e12a4765aae54a964fe3b0691a249c269a0e9c1"
+    }
+  }
 }
